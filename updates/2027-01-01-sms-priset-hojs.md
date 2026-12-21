@@ -1,10 +1,8 @@
 ---
-title: "Priset för SMS höjs"
-date: "2027-01-01"
-type: "information"
-summary: "Från och med den 1 januari 2027 höjs priset för SMS från 55 till 70 öre."
+title: "Prisjustering för SMS"
+date: "2026-12-21"
+type: "update"
+summary: "Från och med den 1 januari 2027 justeras priset per smsdel till 70 öre."
 ---
 
-Från och med den 1 januari 2027 höjs priset för SMS från 55 öre till 70 öre.
-
-Prisändringen görs på grund av ökade priser hos vår SMS-leverantör.
+Från och med den 1 januari 2027 justeras priset för SMS från 55 öre till 70 öre per smsdel. Prisändringen görs för att kunna fortsätta leverera en säker, stabil och smidig sms-lösning i eHUB. Vid frågor, kontakta info@studio27.se.
