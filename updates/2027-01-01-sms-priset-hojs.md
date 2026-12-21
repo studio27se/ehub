@@ -1,7 +1,7 @@
 ---
 title: "Prisjustering för SMS"
 date: "2026-12-21"
-type: "update"
+type: "uppdatering"
 summary: "Från och med den 1 januari 2027 justeras priset per smsdel till 70 öre."
 ---
 
